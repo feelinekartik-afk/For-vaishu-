@@ -3,13 +3,13 @@ export const CONFIG = {
   herName: "Vaishu",
   openingTitle: "Hello Sundar Haseena... ❤️",
   openingSubtitle: "I made a little something for you. It's not much, but every little detail has a piece of my heart.",
-  music: "public/music/romantic-song.mp3",
+  music: "./romantic-song.mp3",
   photos: [
-    { src: "public/photos/vaishu-01.png", caption: "Some moments look like they were made of a little bit of magic.", alt: "Vaishu in a cream outfit beneath warm festive lights" },
-    { src: "public/photos/vaishu-02.png", caption: "Some pictures just make the world feel a little brighter.", alt: "Vaishu smiling in a blue shirt outdoors" },
-    { src: "public/photos/vaishu-03.png", caption: "Two little frames, one very lovely smile.", alt: "Two photographs of Vaishu in an orange saree" },
-    { src: "public/photos/vaishu-04.png", caption: "A little sunshine, a little sparkle, and a whole lot of pretty.", alt: "Vaishu in a yellow and dark green outfit" },
-    { src: "public/photos/vaishu-05.png", caption: "How can someone look this effortlessly beautiful?", alt: "Vaishu in a pastel floral outfit" }
+    { src: "./vaishu-01.png", caption: "Some moments look like they were made of a little bit of magic.", alt: "Vaishu in a cream outfit beneath warm festive lights" },
+    { src: "./vaishu-02.png", caption: "Some pictures just make the world feel a little brighter.", alt: "Vaishu smiling in a blue shirt outdoors" },
+    { src: "./vaishu-03.png", caption: "Two little frames, one very lovely smile.", alt: "Two photographs of Vaishu in an orange saree" },
+    { src: "./vaishu-04.png", caption: "A little sunshine, a little sparkle, and a whole lot of pretty.", alt: "Vaishu in a yellow and dark green outfit" },
+    { src: "./vaishu-05.png", caption: "How can someone look this effortlessly beautiful?", alt: "Vaishu in a pastel floral outfit" }
   ],
   littleThings: [
     { title: "Your Smile", message: "Muskuraya karo khubsurat lagti hoo." },
