@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="src/style.css">
+  <link rel="stylesheet" href="./style.css"
 </head>
 <body>
   <div class="grain"></div><div class="ambient" aria-hidden="true"></div>
@@ -19,7 +19,7 @@
     <button id="musicToggle" class="icon-btn" aria-label="Play or pause music">Ⅱ</button>
     <button id="muteToggle" class="icon-btn" aria-label="Mute or unmute music">♪</button>
   </div>
-  <audio id="bgMusic" src="public/music/romantic-song.mp3" loop preload="none"></audio>
+  <audio id="bgMusic" src="./romantic-song.mp3" loop preload="none"></audio>
 
   <main>
     <section class="screen opening active" id="opening">
@@ -105,6 +105,6 @@
 
   <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer"><button id="lightboxClose" aria-label="Close photo">×</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script type="module" src="src/main.js"></script>
+  <script type="module" src="./main.js"></script>
 </body>
 </html>
