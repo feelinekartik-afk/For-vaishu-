@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21182d">
+  <meta name="description" content="A little world made just for Vaishu. A New Year surprise.">
+  <title>A Little World Made Just For You ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <div class="grain"></div><div class="ambient" aria-hidden="true"></div>
+  <div class="music-dock hidden" id="musicDock">
+    <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="music-label">a little soundtrack</span>
+    <button id="musicToggle" class="icon-btn" aria-label="Play or pause music">Ⅱ</button>
+    <button id="muteToggle" class="icon-btn" aria-label="Mute or unmute music">♪</button>
+  </div>
+  <audio id="bgMusic" src="public/music/romantic-song.mp3" loop preload="none"></audio>
+
+  <main>
+    <section class="screen opening active" id="opening">
+      <div class="stars" aria-hidden="true"></div>
+      <p class="eyebrow">A LITTLE NOTE FOR SOMEONE SPECIAL</p>
+      <h1 id="openingTitle">Hello Sundar Haseena... <span>♥</span></h1>
+      <p class="intro-copy" id="openingSubtitle">I made a little something for you. It's not much, but every little detail has a piece of my heart.</p>
+      <div class="envelope-wrap">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <button class="envelope" id="openSurprise" aria-label="Open your little surprise">
+          <span class="envelope-flap"></span><span class="envelope-paper">for you ♡</span><span class="envelope-body"></span>
+          <span class="seal">♥</span>
+        </button>
+        <span class="float-heart h-one">♡</span><span class="float-heart h-two">✦</span><span class="float-heart h-three">♡</span>
+      </div>
+      <button class="primary-btn" id="openButton">Open Your Little Surprise <span>💌</span></button>
+      <p class="tiny-note">best opened with a little time, and maybe headphones</p>
+    </section>
+
+    <div id="story" class="hidden">
+      <nav class="story-nav">
+        <a class="brand" href="#top">little world <span>♡</span></a>
+        <div class="nav-links"><a href="#memories">Memories</a><a href="#little-things">Little things</a><a href="#letter">The letter</a><a href="#new-year">2027</a></div>
+      </nav>
+
+      <section class="hero section-pad" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">A SMALL WORLD, MADE WITH CARE</p>
+          <h2>For you,<br><em>Vaishu.</em></h2>
+          <p>Some people make even ordinary days feel a little more special. This little corner of the internet is for one of them.</p>
+          <a class="text-link" href="#memories">Take a little look <span>↓</span></a>
+        </div>
+        <div class="hero-art"><div class="hero-glow"></div><div class="hero-heart">♡</div><span class="hero-spark s1">✧</span><span class="hero-spark s2">✦</span><span class="hero-spark s3">✧</span><div class="hero-caption">a little something<br>just for you</div></div>
+      </section>
+
+      <section class="section-pad memories" id="memories">
+        <div class="section-heading"><p class="eyebrow">A FEW FAVOURITE FRAMES</p><h2>A gallery of <em>your lovely self.</em></h2><p>Not a perfect collection. Just a few moments I wanted to keep close.</p></div>
+        <div class="photo-grid" id="photoGrid"></div>
+      </section>
+
+      <section class="section-pad notes-section" id="little-things">
+        <div class="section-heading"><p class="eyebrow">IN CASE YOU FORGET</p><h2>Just a few things<br><em>I want you to know...</em></h2><p>Tap each little note. They have something to tell you.</p></div>
+        <div class="note-grid" id="noteGrid"></div>
+        <div class="heart-action"><button class="outline-btn" id="heartShower">A little shower of hearts <span>♡</span></button><p id="heartFeedback" class="feedback" aria-live="polite"></p></div>
+      </section>
+
+      <section class="section-pad letter-section" id="letter">
+        <div class="section-heading"><p class="eyebrow">SOMETHING I WANTED TO SAY</p><h2>A letter for <em>sundar si madam.</em></h2><p>It may be a little long. I blame the person who gave me so much to write about.</p></div>
+        <button class="letter-card" id="letterOpen" aria-expanded="false">
+          <span class="letter-top">a personal note</span><span class="letter-script">Hello sundar madam,</span><span class="wax">♥</span><span class="letter-hint">tap to unfold</span>
+        </button>
+        <article class="letter-paper hidden" id="letterPaper"><div class="paper-inner"><p class="paper-kicker">A LETTER, JUST FOR YOU</p><div id="letterText"></div><button class="close-letter" id="letterClose">Fold this letter ↑</button></div></article>
+      </section>
+
+      <section class="section-pad little-magic">
+        <div class="section-heading"><p class="eyebrow">A FEW TINY SURPRISES</p><h2>Because one surprise<br><em>is never quite enough.</em></h2></div>
+        <div class="magic-grid">
+          <button class="magic-card" id="starReveal"><span class="magic-icon">✦</span><b>A little star</b><small>There's a message hiding here</small><span class="magic-result" id="starMessage"></span></button>
+          <button class="magic-card" id="jarReveal"><span class="magic-icon">♡</span><b>The note jar</b><small>Pick a tiny note from the jar</small><span class="magic-result" id="jarMessage"></span></button>
+          <button class="magic-card" id="scratchReveal"><span class="magic-icon">✧</span><b>A secret underneath</b><small>Tap to uncover your message</small><span class="magic-result" id="scratchMessage">Tap to reveal ♡</span></button>
+        </div>
+        <div class="one-more"><button class="primary-btn" id="oneMore">One More Little Surprise <span>✨</span></button><p id="oneMoreMessage" class="feedback" aria-live="polite"></p></div>
+      </section>
+
+      <section class="section-pad new-year" id="new-year">
+        <div class="year-stars"></div>
+        <p class="eyebrow">A NEW CHAPTER BEGINS</p><h2>Here's to everything<br><em>beautiful ahead...</em></h2>
+        <div class="countdown" id="countdown"><div><strong id="days">00</strong><span>days</span></div><div><strong id="hours">00</strong><span>hours</span></div><div><strong id="minutes">00</strong><span>minutes</span></div><div><strong id="seconds">00</strong><span>seconds</span></div></div>
+        <p class="countdown-caption" id="countdownCaption">Counting down to a fresh little beginning.</p>
+        <div class="celebration hidden" id="celebration"><p class="eyebrow">THE MOMENT IS HERE</p><h3>HAPPY NEW YEAR<br><em>2027!</em></h3><div class="gold-sparkles">✦　✧　✦　♡　✧</div></div>
+        <div class="new-year-note"><p id="newYearText"></p></div>
+      </section>
+
+      <section class="final-screen section-pad" id="final">
+        <div class="final-stars"></div><p class="eyebrow">BEFORE YOU GO</p><h2>One last <em>thing...</em></h2>
+        <p id="finalText" class="final-message"></p>
+        <button class="primary-btn" id="replay">Replay dubara padhna hai? <span>↻</span></button>
+        <p class="signature">made with a little extra care <span>♡</span></p>
+      </section>
+      <footer>this little world was made just for you · 2027 ♡</footer>
+    </div>
+  </main>
+
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer"><button id="lightboxClose" aria-label="Close photo">×</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
